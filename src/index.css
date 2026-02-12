@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  @apply scroll-smooth;
+}
+
+:root {
+  --color-bg: #f8f9fa;
+  --color-surface: #ffffff;
+  --color-text: #1a1a1a;
+}
+
+.dark {
+  --color-bg: #0f0f1e;
+  --color-surface: #1a1a2e;
+  --color-text: #ffffff;
+}
+
+html {
+  @apply scroll-smooth;
+}
+
+body {
+  @apply bg-light-bg dark:bg-dark-bg text-gray-900 dark:text-white transition-colors duration-300;
+}
+
+/* Glass morphism utilities */
+.glass {
+  @apply bg-glass-light dark:bg-glass-dark backdrop-blur-md border border-glass-light dark:border-glass-dark rounded-2xl;
+}
+
+.glass-sm {
+  @apply bg-glass-light dark:bg-glass-dark backdrop-blur-md border border-glass-light dark:border-glass-dark rounded-lg;
+}
+
+/* Gradient text */
+.gradient-text {
+  @apply bg-gradient-to-r from-neon-cyan via-neon-purple to-neon-pink bg-clip-text text-transparent dark:from-neon-cyan dark:via-neon-purple dark:to-neon-pink;
+}
+
+/* Glow effects */
+.glow-cyan {
+  @apply shadow-glow-cyan;
+}
+
+.glow-purple {
+  @apply shadow-glow-purple;
+}
+
+.glow-pink {
+  @apply shadow-glow-pink;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-light-bg dark:bg-dark-bg;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-neon-cyan dark:bg-neon-cyan rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-neon-purple;
+}
